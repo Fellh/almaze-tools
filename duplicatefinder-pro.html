@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Duplicate RAW, JPG &amp; Video Finder for Windows — DuplicateFinder Pro</title>
-<meta name="description" content="Find duplicate RAW files, JPGs and videos across two folders or two entire drives. Matched by content, not filename. Nothing is deleted — flagged files go to quarantine, restorable any time. Windows, $34 one-time.">
+<meta name="description" content="Find duplicate RAW files, JPGs and videos across two folders or two entire drives. Matched by content, not filename. Nothing is deleted — flagged files go to quarantine, restorable any time. Windows, one-time purchase.">
 <link rel="canonical" href="https://almaze.tools/duplicatefinder-pro.html">
 
 <meta property="og:type" content="website">
@@ -169,7 +169,7 @@
   .pp-hero .cta-note{ margin-top:16px; }
 
   /* Use cases — three real situations, not three feature nouns */
-  .cases{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .cases{ display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
   .case{
     border:1px solid var(--line); border-radius:4px;
     background:linear-gradient(135deg, var(--bg-panel), var(--bg-panel-2));
@@ -270,6 +270,12 @@
   .backup-warn{ margin:28px 0 0; padding:18px 22px; max-width:70ch;
     border:1px solid var(--gold); border-left:6px solid var(--gold);
     border-radius:6px; background:rgba(201,162,39,0.10); }
+  .new-note{ margin:22px 0 0; padding:18px 22px; max-width:70ch;
+    border:1px solid var(--ice); border-left:6px solid var(--ice);
+    border-radius:6px; background:rgba(191,230,242,0.08); }
+  .new-note strong.t{ display:block; color:var(--ice); font-size:1.05rem; margin-bottom:6px; }
+  .new-note p{ margin:0; }
+  .new-note a{ color:var(--ice); }
   .backup-warn strong.t{ display:block; color:var(--gold-soft); font-size:1.05rem; margin-bottom:6px; }
   .backup-warn p{ margin:0; color:var(--ink); font-size:0.97rem; line-height:1.55; }
   .backup-warn a{ color:var(--gold-soft); }
@@ -296,9 +302,13 @@
   <p class="lede">DuplicateFinder Pro — <strong>DFP</strong> for short — has a <strong>Folder Duplicates</strong> tab built for exactly this. Point it at two folders, or two entire drives, and it tells you which files are genuinely identical inside, byte for byte, no matter what either folder is named or when it was copied. Then it moves the extra copies to quarantine, where one click puts them back whenever you change your mind.</p>
   <div class="cta-row">
     <a class="btn btn-gold" href="/download.html">Scan your archive free →</a>
-    <a class="btn btn-ghost" href="https://almaze7.gumroad.com/l/duplicatefinder-pro/FOUNDING34" target="_blank" rel="noopener">Buy — $34 one-time</a>
+    <a class="btn btn-ghost" href="https://almaze7.gumroad.com/l/duplicatefinder-pro/FOUNDING34" target="_blank" rel="noopener">Buy — $34 one-time · $49 from Jan 1, 2027</a>
   </div>
   <p class="cta-note">Scanning and the full CSV and HTML reports are free, with no account. A licence is only needed to move files into quarantine.</p>
+  <div class="new-note" role="note">
+    <strong class="t">New in 1.7: Similar Shots</strong>
+    <p>Most of a full drive isn't exact copies. It's the shots taken moments apart: a burst, a blink, the same pose from a step to the left. Tick <strong>Similar Shots</strong> and DFP groups them on their own tab, side by side, so you can pick the best and flag the rest. Every shot starts as Keep, and nothing is chosen for you. <a href="#similar-shots">How it works &rarr;</a></p>
+  </div>
   <div class="backup-warn" role="note">
     <strong class="t">&#9888; Is one of your drives a backup? Then those copies are not clutter.</strong>
     <p>A backup on a separate drive is your safety net. Quarantine only from the drive you mean to tidy, and never leave yourself with a single copy. The safe rule is three copies, on two kinds of storage, one kept somewhere else. The copies worth removing are the accidental ones piling up on the same drive. <a href="/duplicatefinder-pro.html#backups">How to use it safely with backups &rarr;</a></p>
@@ -309,9 +319,14 @@
   <div class="wrap">
 
     <p class="eyebrow">What it's for</p>
-    <h2 style="font-size:2rem; margin:10px 0 40px;">Three situations it was built around</h2>
+    <h2 style="font-size:2rem; margin:10px 0 40px;">Four situations it was built around</h2>
 
     <div class="cases">
+      <div class="case" id="similar-shots">
+        <p class="eyebrow" style="color:var(--ink-dim);">After a busy shoot &middot; new in 1.7</p>
+        <h3>A dozen near-identical shots, one keeper</h3>
+        <p>Bursts and frames taken seconds apart aren't copies, so a search for duplicates never catches them, yet they are often what fills a drive. Tick Similar Shots and DFP groups photos and RAW files taken moments apart, even if the camera moved, and shows them side by side. Every shot starts as Keep. Pick the ones you don't want, click Flag Selected for Deletion, and move them to quarantine. At least one shot in each group always stays, and nothing is erased until you choose to.</p>
+      </div>
       <div class="case">
         <p class="eyebrow" style="color:var(--ink-dim);">Before you clear a card</p>
         <h3>Confirming a camera dump landed</h3>
