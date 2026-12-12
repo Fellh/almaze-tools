@@ -373,5 +373,14 @@
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "94e8b447de704cce9bfb77ae229d62cb"}'></script>
 <!-- End Cloudflare Web Analytics -->
 
+<script>
+/* From 1 January 2027 (midnight Pacific, when the FOUNDING34 code ends on Gumroad) the $34 founding price is gone:
+   show $49 and link to the plain Gumroad page. */
+(function () {
+  if (Date.now() < Date.parse('2027-01-01T08:00:00Z')) return;
+  document.querySelectorAll('a[href*="/FOUNDING34"]').forEach(function (a) { a.href = a.href.replace('/FOUNDING34', ''); });
+  document.querySelectorAll('[data-from-2027]').forEach(function (e) { e.innerHTML = e.getAttribute('data-from-2027'); });
+})();
+</script>
 </body>
 </html>

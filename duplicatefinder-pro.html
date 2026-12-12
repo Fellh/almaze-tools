@@ -297,12 +297,12 @@
 
 <header class="pp-hero wrap">
   <p class="eyebrow">DuplicateFinder Pro · Windows</p>
-  <h1>Find duplicate photos, RAW files and videos across two drives</h1>
-  <p class="deck">The same photos are on <em>both</em> drives. Which ones?</p>
+  <h1>Find duplicate photos, RAW files and videos — and the keeper among your similar shots</h1>
+  <p class="deck">The same photos are on <em>both</em> drives. Which ones? And which of twelve near-identical frames is the one to keep?</p>
   <p class="lede">DuplicateFinder Pro — <strong>DFP</strong> for short — has a <strong>Folder Duplicates</strong> tab built for exactly this. Point it at two folders, or two entire drives, and it tells you which files are genuinely identical inside, byte for byte, no matter what either folder is named or when it was copied. Then it moves the extra copies to quarantine, where one click puts them back whenever you change your mind.</p>
   <div class="cta-row">
     <a class="btn btn-gold" href="/download.html">Scan your archive free →</a>
-    <a class="btn btn-ghost" href="https://almaze7.gumroad.com/l/duplicatefinder-pro/FOUNDING34" target="_blank" rel="noopener">Buy — $34 one-time · $49 from Jan 1, 2027</a>
+    <a class="btn btn-ghost" href="https://almaze7.gumroad.com/l/duplicatefinder-pro/FOUNDING34" target="_blank" rel="noopener" data-from-2027="Buy — $49 one-time">Buy — $34 one-time · $49 from Jan 1, 2027</a>
   </div>
   <p class="cta-note">Scanning and the full CSV and HTML reports are free, with no account. A licence is only needed to move files into quarantine.</p>
   <div class="new-note" role="note">
@@ -504,8 +504,8 @@
 
     <div class="panel buy">
       <p class="eyebrow">One-time purchase</p>
-      <p class="price">$34 <s>$49</s></p>
-      <p class="sub">Founding-user price until December 31, 2026; $49 from January 1, 2027. No subscription, no account, and no online check after the first activation — which matters if you work on location.</p>
+      <p class="price" data-from-2027="$49">$34 <s>$49</s></p>
+      <p class="sub" data-from-2027="One-time price. No subscription, no account, and no online check after the first activation — which matters if you work on location.">Founding-user price until December 31, 2026; $49 from January 1, 2027. No subscription, no account, and no online check after the first activation — which matters if you work on location.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://almaze7.gumroad.com/l/duplicatefinder-pro/FOUNDING34" target="_blank" rel="noopener">Buy DuplicateFinder Pro →</a>
         <a class="btn btn-ghost" href="/download.html">Verify the installer</a>
@@ -685,5 +685,14 @@
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "94e8b447de704cce9bfb77ae229d62cb"}'></script>
 <!-- End Cloudflare Web Analytics -->
 
+<script>
+/* From 1 January 2027 (midnight Pacific, when the FOUNDING34 code ends on Gumroad) the $34 founding price is gone:
+   show $49 and link to the plain Gumroad page. */
+(function () {
+  if (Date.now() < Date.parse('2027-01-01T08:00:00Z')) return;
+  document.querySelectorAll('a[href*="/FOUNDING34"]').forEach(function (a) { a.href = a.href.replace('/FOUNDING34', ''); });
+  document.querySelectorAll('[data-from-2027]').forEach(function (e) { e.innerHTML = e.getAttribute('data-from-2027'); });
+})();
+</script>
 </body>
 </html>
