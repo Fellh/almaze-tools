@@ -550,6 +550,7 @@
   <ul>
     <li>Windows system folders and program installation folders are excluded from scanning and can never be flagged, whichever drive they happen to sit on.</li>
     <li><b>Windows File History</b> folders are excluded too. Windows keeps and prunes those backup versions itself, and removing copies from them file by file would break its restore history.</li>
+    <li>Any folder named <b>iCloud Photos</b> is skipped, because removing a file from a live iCloud folder can also remove it from your iPhone and from iCloud. If yours is only an ordinary copy, for example on an archive drive, rename the folder and the app will check it. Do not rename the folder that iCloud for Windows itself uses.</li>
     <li>Lightroom catalogs, their working files and their backups are never listed or moved.</li>
     <li>Quarantine never moves a file to another drive.</li>
     <li>The quarantine folder itself is excluded, so quarantined files are never re-detected as duplicates of the originals they came from.</li>
